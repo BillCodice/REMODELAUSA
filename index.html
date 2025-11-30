@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Remodelaciones de Viviendas - Estilo Americano</title>
+    <meta name="description"
+        content="Remodelaciones de viviendas inspiradas en proyectos residenciales de Estados Unidos: cocinas, baños, fachadas, pisos y más." />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+    <!-- Google Fonts (opcional) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+        }
+
+        .gallery-img {
+            border-radius: 12px;
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background-color: #f5f5f5;
+        }
+
+        /* NAVBAR */
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.75)),
+                url("https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg?auto=compress&cs=tinysrgb&w=1600") center/cover no-repeat;
+            color: #fff;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+        }
+
+        /* SECCIONES GENERALES */
+        section {
+            padding: 70px 0;
+        }
+
+        .section-title {
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-subtitle {
+            color: #6c757d;
+            margin-bottom: 2rem;
+        }
+
+        /* SERVICIOS */
+        .service-card {
+            border: 1px solid #eee;
+            border-radius: 10px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .service-card h5 {
+            font-weight: 600;
+        }
+
+        /* GALERÍA */
+        .gallery-img {
+            border-radius: 10px;
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .before-after-label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: #6c757d;
+        }
+
+        /* PROCESO */
+        .step-number {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #0d6efd;
+            color: #fff;
+            font-weight: 600;
+            margin-right: 10px;
+        }
+
+        /* TESTIMONIOS */
+        .testimonial-card {
+            border-radius: 10px;
+            border: 1px solid #eee;
+        }
+
+        /* CONTACTO */
+        .contact-section {
+            background-color: #f8f9fa;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #111827;
+            color: #9ca3af;
+            padding: 25px 0;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #e5e7eb;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (min-width: 992px) {
+            .hero h1 {
+                font-size: 3.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">RemodelaUSA</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white px-3 ms-lg-2"
+                            href="#contacto">Cotiza aquí</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Remodelaciones de Viviendas<br /></h1>
+                <p class="mt-3">
+                    Transformamos cocinas, baños, salas y fachadas con un estilo moderno y funcional,
+                    tomando como referencia las tendencias de remodelación residencial más populares en EE.UU.
+                </p>
+                <div class="mt-4 d-flex flex-wrap gap-2">
+                    <a href="#proyectos" class="btn btn-primary btn-lg">Ver proyectos</a>
+                    <a href="#contacto" class="btn btn-outline-light btn-lg">Solicitar cotización</a>
+                </div>
+                <p class="mt-3 small text-white-50">
+                    Cocinas abiertas • Baños modernos • Pisos de alto tránsito • Renovación de exteriores
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+        <div class="container">
+            <h2 class="section-title text-center">Servicios de Remodelación</h2>
+            <p class="section-subtitle text-center">
+                Trabajamos las áreas más importantes del hogar, replicando los estándares de remodelación
+                típicos de viviendas en Estados Unidos.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 service-card">
+                        <h5>Cocinas (Kitchen Remodeling)</h5>
+                        <p class="mb-2">
+                            Diseño de cocinas abiertas, cambio de gabinetes, instalación de islas, superficies de
+                            cuarzo,
+                            iluminación empotrada y más.
+                        </p>
+                        <ul class="small mb-0">
+                            <li>Estilo moderno o farmhouse</li>
+                            <li>Optimización de almacenamiento</li>
+                            <li>Integración sala–comedor</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 service-card">
+                        <h5>Baños (Bathroom Remodeling)</h5>
+                        <p class="mb-2">
+                            Remodelación completa de baños con duchas tipo walk-in, cerámicos modernos, mamparas de
+                            vidrio
+                            y vanities con lavatorios dobles.
+                        </p>
+                        <ul class="small mb-0">
+                            <li>Duchas amplias sin bordes</li>
+                            <li>Revestimientos tipo subway tile</li>
+                            <li>Iluminación y espejos LED</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 service-card">
+                        <h5>Pisos (Flooring)</h5>
+                        <p class="mb-2">
+                            Instalación de pisos vinílicos SPC, laminados y porcelanatos de alto tránsito, inspirados en
+                            los acabados residenciales de EE.UU.
+                        </p>
+                        <ul class="small mb-0">
+                            <li>Pisos resistentes a la humedad</li>
+                            <li>Instalación limpia y rápida</li>
+                            <li>Aspecto madera natural</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 service-card">
+                        <h5>Fachadas y Exteriores</h5>
+                        <p class="mb-2">
+                            Renovación de fachadas con acabados modernos, pintura exterior, puertas de ingreso y
+                            detalles
+                            inspirados en el estilo suburbano americano.
+                        </p>
+                        <ul class="small mb-0">
+                            <li>Actualización de color y textura</li>
+                            <li>Cambio de puertas y ventanas</li>
+                            <li>Iluminación arquitectónica</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 service-card">
+                        <h5>Patios y Terrazas (Backyard / Deck)</h5>
+                        <p class="mb-2">
+                            Diseño de patios, decks y áreas sociales al aire libre, pensados para reuniones familiares
+                            y estilo de vida americano.
+                        </p>
+                        <ul class="small mb-0">
+                            <li>Terrazas con madera o deck compuesto</li>
+                            <li>Espacios para parrilla</li>
+                            <li>Iluminación y jardinería básica</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="p-4 service-card">
+                        <h5>Remodelación Integral</h5>
+                        <p class="mb-2">
+                            Proyecto completo que integra varias áreas de la vivienda, optimizando distribución,
+                            iluminación y acabados.
+                        </p>
+                        <ul class="small mb-0">
+                            <li>Rediseño de planta</li>
+                            <li>Unificación de ambientes</li>
+                            <li>Acompañamiento de inicio a fin</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROYECTOS / GALERÍA -->
+    <section id="proyectos">
+        <div class="container">
+            <h2 class="section-title text-center">Proyectos de Remodelación</h2>
+            <p class="section-subtitle text-center">
+                Ejemplos de remodelaciones residenciales inspiradas en el mercado estadounidense.
+                Puedes reemplazar estas imágenes por fotos reales de tus proyectos.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- PROYECTO 1: COCINA -->
+                <div class="col-md-6 col-lg-4">
+                    <span class="before-after-label">Antes</span>
+                    <img src="img/projects/kitchen00.jpg"
+                        alt="Cocina antes de remodelación" class="gallery-img mb-2" />
+                    <span class="before-after-label">Después</span>
+                    <img src="img/projects/kitchen01.jpg" alt="Cocina después de la remodelación"
+                        class="gallery-img" />
+                    <h5 class="mt-3">Cocina abierta estilo americano</h5>
+                    <p class="small text-muted">
+                        Apertura de muro hacia el comedor, instalación de isla central, cambio de gabinetes
+                        y superficies de cuarzo color blanco.
+                    </p>
+                </div>
+
+                <!-- PROYECTO 2: BAÑO -->
+                <div class="col-md-6 col-lg-4">
+                    <span class="before-after-label">Antes</span>
+                    <img src="img/projects/bathroom00.jfif"
+                        alt="Baño antes de remodelación" class="gallery-img mb-2" />
+                    <span class="before-after-label">Después</span>
+                    <img src="img/projects/bathroom.jpg"
+                        alt="Baño después de remodelación" class="gallery-img" />
+                    <h5 class="mt-3">Baño principal tipo suite</h5>
+                    <p class="small text-muted">
+                        Ducha tipo walk-in con vidrio templado, revestimiento moderno y vanity con lavatorio doble.
+                    </p>
+                </div>
+
+                <!-- PROYECTO 3: FACHADA -->
+                <div class="col-md-6 col-lg-4">
+                    <span class="before-after-label">Antes</span>
+                    <img src="img/projects/face001.webp"
+                        alt="Fachada antes de remodelación" class="gallery-img mb-2" />
+                    <span class="before-after-label">Después</span>
+                    <img src="img/projects/face02.jpg"
+                        alt="Fachada después de remodelación" class="gallery-img" />
+                    <h5 class="mt-3">Renovación de fachada</h5>
+                    <p class="small text-muted">
+                        Actualización de color exterior, mejora de puerta principal y cambio de revestimientos
+                        frontales.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PROCESO -->
+    <section id="proceso" class="bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Nuestro Proceso de Trabajo</h2>
+            <p class="section-subtitle text-center">
+                Acompañamos todo el proyecto, desde la idea inicial hasta la entrega final de la remodelación.
+            </p>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-md-4">
+                    <div class="d-flex">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h5>Visita y diagnóstico</h5>
+                            <p class="small mb-0">
+                                Evaluamos tu vivienda, escuchamos tus necesidades y tomamos medidas para proponer
+                                un diseño acorde a tu presupuesto.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h5>Propuesta de diseño</h5>
+                            <p class="small mb-0">
+                                Presentamos una propuesta inspirada en remodelaciones estadounidenses, definiendo
+                                materiales, acabados y tiempos estimados.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h5>Ejecución y entrega</h5>
+                            <p class="small mb-0">
+                                Ejecutamos la obra con supervisión constante, cuidando los detalles hasta entregarte
+                                un hogar renovado y listo para disfrutarse.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios">
+        <div class="container">
+            <h2 class="section-title text-center">Lo que dicen nuestros clientes</h2>
+            <p class="section-subtitle text-center">
+                Estos testimonios son ejemplos; puedes reemplazarlos por opiniones reales de tus clientes.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 testimonial-card h-100">
+                        <p class="mb-2">
+                            “Nuestra cocina se siente como una casa americana. La isla central y la iluminación hicieron
+                            toda la diferencia.”
+                        </p>
+                        <p class="small mb-0"><strong>Laura & Miguel</strong> – Remodelación de cocina</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 testimonial-card h-100">
+                        <p class="mb-2">
+                            “El baño principal quedó amplio y moderno, similar a lo que veíamos en fotos de Pinterest.
+                            Cumplieron tiempos y presupuesto.”
+                        </p>
+                        <p class="small mb-0"><strong>Carlos</strong> – Baño tipo suite</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 testimonial-card h-100">
+                        <p class="mb-2">
+                            “La fachada de la casa ahora luce como una vivienda americana de suburbio. El cambio de
+                            color
+                            y puerta fue clave.”
+                        </p>
+                        <p class="small mb-0"><strong>Familia Rojas</strong> – Renovación de fachada</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2 class="section-title text-center">Solicita una Cotización</h2>
+            <p class="section-subtitle text-center">
+                Cuéntanos qué parte de tu hogar quieres remodelar y te enviaremos una propuesta inspirada
+                en remodelaciones de viviendas en Estados Unidos.
+            </p>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!--
+                        Puedes conectar este formulario a Formspree (https://formspree.io/)
+                        cambiando el atributo action por la URL que ellos te dan.
+                    -->
+                    <form class="row g-3" action="#" method="post">
+                        <div class="col-md-6">
+                            <label for="nombre" class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control" id="nombre" name="nombre" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="email" class="form-label">Correo electrónico</label>
+                            <input type="email" class="form-control" id="email" name="email" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="telefono" class="form-label">Teléfono / WhatsApp</label>
+                            <input type="text" class="form-control" id="telefono" name="telefono" />
+                        </div>
+                        <div class="col-md-6">
+                            <label for="tipoProyecto" class="form-label">Tipo de remodelación</label>
+                            <select id="tipoProyecto" name="tipoProyecto" class="form-select">
+                                <option value="Cocina">Cocina</option>
+                                <option value="Baño">Baño</option>
+                                <option value="Pisos">Pisos</option>
+                                <option value="Fachada">Fachada / Exterior</option>
+                                <option value="Patio">Patio / Terraza</option>
+                                <option value="Integral">Remodelación integral</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="mensaje" class="form-label">Cuéntanos tu idea</label>
+                            <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
+                                placeholder="Ejemplo: Quiero remodelar mi cocina y abrirla hacia la sala, con isla central y acabados modernos."
+                                required></textarea>
+                        </div>
+                        <div class="col-12 text-center">
+                            <button type="submit" class="btn btn-primary btn-lg px-5">
+                                Enviar consulta
+                            </button>
+                        </div>
+                        <p class="small text-center text-muted mb-0">
+                            También podemos tomar como referencia fotos de remodelaciones en EE.UU. que te gusten.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-1">
+                &copy; <span id="year"></span> RemodelaUSA. Todos los derechos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <!-- JS simple -->
+    <script>
+        // Año dinámico en el footer
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
